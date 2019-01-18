@@ -1,4 +1,3 @@
-# InputService输入服务
 
 输入服务通过暴露简单的接口隐藏不同设备之间的输入差异
 
@@ -15,13 +14,6 @@ When switching between different environment, you will encounter multiple scenes
 For example, in an battle, the key is determined as an attack key, but in the scenario environment, the key is determined as a dialog key, and in order to be able to switch between these scenes, the framework provides a stack of *input environments*. 
 
 Every time a new environment is pushed in, it will only be input for this environment. For example, when the menu is opened in the game, the comfirm button will only be retrieved by the menu. Although the game scene is also running, it will not get the corresponding operation.
-
-# AnyService/某个服务
-
-//关于服务的介绍
-
-//Introduction about service.
-
 ---
 
 ## 变量和常量 Variable and constant
