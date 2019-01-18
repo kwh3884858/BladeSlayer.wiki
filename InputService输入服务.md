@@ -14,6 +14,7 @@ When switching between different environment, you will encounter multiple scenes
 For example, in an battle, the key is determined as an attack key, but in the scenario environment, the key is determined as a dialog key, and in order to be able to switch between these scenes, the framework provides a stack of *input environments*. 
 
 Every time a new environment is pushed in, it will only be input for this environment. For example, when the menu is opened in the game, the comfirm button will only be retrieved by the menu. Although the game scene is also running, it will not get the corresponding operation.
+
 ---
 
 ## 变量和常量 Variable and constant
@@ -21,13 +22,13 @@ Every time a new environment is pushed in, it will only be input for this enviro
 ### 枚举 Enumeration
 #### 环境枚举 Environment enumeration type
 
-Environment type for scene.
-
 每个场景都场景定一个操作环境
 
 例如：战斗场景和对话场景，使用的就是一套不同的操作环境。
 
 UI也被归入到一个场景中，场景加载时，根据数据导入需要的UI模块。
+
+Environment type for scene.
 
 Each scene has an operating environment
 
